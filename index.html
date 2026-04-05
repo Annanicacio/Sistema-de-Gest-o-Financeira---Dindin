@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dindin - Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar p-3 shadow-sm mb-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo"><i class="bi bi-cash-coin"></i> Dindin</a>
+      <div class="d-none d-md-block">
+        <a href="index.html" class="btn btn-success">Dashboard</a>
+        <a href="form.html" class="btn btn-light">Adicionar</a>
+        <a href="historico.html" class="btn btn-light">Histórico</a>
+        <a href="metas.html" class="btn btn-light">Metas</a>
+        <a href="investir.html" class="btn btn-light">Investimentos</a>
+        <a href="caridade.html" class="btn btn-light">Caridade</a>
+        <a href="perfil.html" class="btn btn-light" title="Meu Perfil"><i class="bi bi-person-circle"></i></a>
+        <a href="login.html" class="btn btn-outline-danger ms-2" title="Sair do Dindin"><i class="bi bi-box-arrow-right"></i> Sair</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mb-5">
+    
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 gap-3">
+      <div>
+        <h3 class="mb-0 fw-bold">Visão Geral</h3>
+        <p class="text-muted mb-0">Acompanhe as suas finanças de perto.</p>
+      </div>
+      <div class="d-flex gap-2">
+        <input type="number" class="form-control shadow-sm border-0 bg-white" style="border-radius: 15px; font-weight: 500; width: 100px;" value="2025" placeholder="Ano" min="2000" max="2100">
+        
+        <select class="form-select shadow-sm border-0 bg-white" style="border-radius: 15px; font-weight: 500; min-width: 130px;">
+          <option value="01">Janeiro</option>
+          <option value="02">Fevereiro</option>
+          <option value="03" selected>Março</option>
+          <option value="04">Abril</option>
+          <option value="05">Maio</option>
+          <option value="06">Junho</option>
+          <option value="07">Julho</option>
+          <option value="08">Agosto</option>
+          <option value="09">Setembro</option>
+          <option value="10">Outubro</option>
+          <option value="11">Novembro</option>
+          <option value="12">Dezembro</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="row g-3 mb-4">
+      <div class="col-md-4">
+        <div class="card p-4 h-100 position-relative" style="background:var(--primary)">
+          <a href="editar-salario.html" class="btn btn-sm btn-light text-success shadow-sm position-absolute top-0 end-0 m-3" title="Editar Salário/Entradas" style="border-radius: 10px;">
+            <i class="bi bi-pencil-fill"></i>
+          </a>
+          <div class="d-flex justify-content-between align-items-start mt-2">
+            <div>
+              <h6 class="text-success-emphasis fw-bold"><i class="bi bi-wallet2"></i> Entradas</h6>
+              <h2 class="fw-bold text-dark mt-2 mb-0">R$ 3.000,00</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card p-4 h-100" style="background:#ffe0e0">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <h6 class="text-danger-emphasis fw-bold"><i class="bi bi-cart-dash"></i> Saídas</h6>
+              <h2 class="fw-bold text-dark mt-2 mb-0">R$ 1.800,00</h2>
+            </div>
+            <span class="badge bg-white text-danger shadow-sm">60% da renda</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 h-100 border border-2 border-success bg-white shadow-sm">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <h6 class="text-muted fw-bold"><i class="bi bi-piggy-bank text-success"></i> Saldo Atual</h6>
+              <h2 class="fw-bold text-dark mt-2 mb-0">R$ 1.200,00</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      
+      <div class="col-lg-7">
+        
+        <div class="card p-4 mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold mb-0">Últimas Transações</h5>
+            <a href="historico.html" class="text-success text-decoration-none small fw-bold">Ver Histórico</a>
+          </div>
+          
+          <div class="list-group list-group-flush mb-3">
+            <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center border-bottom">
+              <div class="d-flex align-items-center gap-3">
+                <div class="bg-light text-warning rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">
+                  <i class="bi bi-basket fs-5"></i>
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Mercado Atacadão</h6>
+                  <small class="text-muted">Alimentação • 15 de Mar</small>
+                </div>
+              </div>
+              <span class="fw-bold text-danger">- R$ 450,00</span>
+            </div>
+            
+            <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center border-bottom">
+              <div class="d-flex align-items-center gap-3">
+                <div class="bg-light text-success rounded-circle d-flex align-items-center justify-content-center" style="width: 45px; height: 45px;">
+                  <i class="bi bi-car-front fs-5"></i>
+                </div>
+                <div>
+                  <h6 class="mb-0 fw-bold">Posto Ipiranga</h6>
+                  <small class="text-muted">Transporte • 12 de Mar</small>
+                </div>
+              </div>
+              <span class="fw-bold text-danger">- R$ 250,00</span>
+            </div>
+          </div>
+          
+          <a href="form.html" class="btn btn-success shadow-sm w-100 py-2 fw-bold" style="border-radius: 15px;">
+            <i class="bi bi-plus-lg"></i> Adicionar Nova Transação
+          </a>
+        </div>
+
+        <div class="card p-4">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold mb-0">Contas Fixas</h5>
+            <a href="form-contas-fixas.html" class="btn btn-sm btn-outline-success fw-bold" style="border-radius: 10px;">
+              <i class="bi bi-plus-lg"></i> Adicionar
+            </a>
+          </div>
+          
+          <div class="list-group list-group-flush">
+            <div class="list-group-item px-0 py-2 d-flex justify-content-between align-items-center border-0">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-house-door text-primary"></i>
+                <span class="fw-bold">Aluguel</span>
+              </div>
+              <span class="fw-bold text-muted">R$ 1.000,00</span>
+            </div>
+            <div class="list-group-item px-0 py-2 d-flex justify-content-between align-items-center border-0">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-mortarboard text-info"></i>
+                <span class="fw-bold">Faculdade</span>
+              </div>
+              <span class="fw-bold text-muted">R$ 550,00</span>
+            </div>
+            <div class="list-group-item px-0 py-2 d-flex justify-content-between align-items-center border-0">
+              <div class="d-flex align-items-center gap-2">
+                <i class="bi bi-heart-pulse text-danger"></i>
+                <span class="fw-bold">Plano de Saúde</span>
+              </div>
+              <span class="fw-bold text-muted">R$ 250,00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="col-lg-5">
+        
+        <div class="card p-4 mb-4 text-center">
+          <h5 class="fw-bold mb-1">Impacto no Salário</h5>
+          <p class="text-muted small mb-4">Veja quanto da sua renda já foi gasta</p>
+          
+          <div class="donut-chart mb-3">
+            <div class="donut-inner shadow-sm">
+              <h3 class="fw-bold mb-0 text-danger">60%</h3>
+              <small class="text-muted fw-bold" style="font-size: 11px;">GASTO</small>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-center gap-4 mt-2">
+            <div class="d-flex align-items-center gap-1 small fw-bold">
+              <i class="bi bi-circle-fill" style="color: #ff8a8a; font-size: 10px;"></i> Gastos
+            </div>
+            <div class="d-flex align-items-center gap-1 small fw-bold">
+              <i class="bi bi-circle-fill" style="color: #b7f0d1; font-size: 10px;"></i> Livre
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-4 mb-4">
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold mb-0">Orçamento</h5>
+            <a href="editar-orcamento.html" class="btn btn-sm btn-light text-success shadow-sm" style="border-radius: 10px;">
+              <i class="bi bi-pencil-fill"></i>
+            </a>
+          </div>
+          
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1 small">
+              <span class="text-muted"><i class="bi bi-basket text-warning"></i> Alimentação</span>
+              <span class="fw-bold">R$ 600 / R$ 800</span>
+            </div>
+            <div class="progress" style="height: 8px; border-radius: 10px;">
+              <div class="progress-bar bg-warning" style="width: 75%"></div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <div class="d-flex justify-content-between mb-1 small">
+              <span class="text-muted"><i class="bi bi-house text-primary"></i> Moradia</span>
+              <span class="fw-bold">R$ 1.000 / R$ 1.000</span>
+            </div>
+            <div class="progress" style="height: 8px; border-radius: 10px;">
+              <div class="progress-bar bg-primary" style="width: 100%"></div>
+            </div>
+          </div>
+
+          <div class="mb-1">
+            <div class="d-flex justify-content-between mb-1 small">
+              <span class="text-muted"><i class="bi bi-car-front text-info"></i> Transporte</span>
+              <span class="fw-bold">R$ 200 / R$ 400</span>
+            </div>
+            <div class="progress" style="height: 8px; border-radius: 10px;">
+              <div class="progress-bar bg-info" style="width: 50%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

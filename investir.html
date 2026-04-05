@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dindin - Meus Investimentos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Estilos para o gráfico de barras em CSS */
+    .bar-chart-container {
+      height: 250px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-around;
+      padding-top: 10px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #e9ecef; 
+    }
+    .bar-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 10%; 
+      height: 100%; 
+    }
+    .bar-value {
+      font-size: 0.8rem;
+      font-weight: bold;
+      color: #2e7d5b;
+      margin-bottom: 5px;
+    }
+    .bar-wrapper {
+      width: 100%;
+      height: 100%; /* Área onde a barra vai crescer */
+      display: flex;
+      align-items: flex-end; /* Garante que a barra cresça de baixo para cima */
+    }
+    .bar {
+      width: 100%;
+      background-color: #7ed6a5; 
+      border-radius: 5px 5px 0 0;
+      transition: all 0.3s ease;
+    }
+    .bar:hover {
+      background-color: #5ab882; 
+      cursor: pointer;
+    }
+    .bar-label {
+      font-size: 0.85rem;
+      color: #6c757d;
+      margin-top: 8px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar p-3 shadow-sm mb-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo"><i class="bi bi-cash-coin"></i> Dindin</a>
+      <div class="d-none d-md-block">
+        <a href="index.html" class="btn btn-light">Dashboard</a>
+        <a href="form.html" class="btn btn-light">Adicionar</a>
+        <a href="historico.html" class="btn btn-light">Histórico</a>
+        <a href="metas.html" class="btn btn-light">Metas</a>
+        <a href="investir.html" class="btn btn-success">Investimentos</a>
+        <a href="caridade.html" class="btn btn-light">Caridade</a>
+        <a href="perfil.html" class="btn btn-light"><i class="bi bi-person-circle"></i></a>
+        <a href="login.html" class="btn btn-outline-danger ms-2" title="Sair do Dindin"><i class="bi bi-box-arrow-right"></i> Sair</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mb-5">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <div>
+        <h3 class="mb-0 fw-bold">Meus Investimentos</h3>
+        <p class="text-muted mb-0">Acompanhe a evolução do seu património.</p>
+      </div>
+      <button class="btn btn-success shadow-sm" style="border-radius: 15px;"><i class="bi bi-plus-lg"></i> Novo Aporte</button>
+    </div>
+
+    <div class="row g-3 mb-5">
+      <div class="col-md-4">
+        <div class="card p-4 h-100 bg-white shadow-sm border border-success border-opacity-25">
+          <h6 class="text-muted fw-bold"><i class="bi bi-safe2 text-secondary"></i> Total Investido</h6>
+          <h2 class="fw-bold text-dark mt-2 mb-0">R$ 1.000,00</h2>
+          <small class="text-muted mt-1">Soma dos seus aportes mensais</small>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card p-4 h-100" style="background:var(--primary)">
+          <h6 class="text-success-emphasis fw-bold"><i class="bi bi-graph-up-arrow"></i> Rendimento (Lucro)</h6>
+          <h2 class="fw-bold text-dark mt-2 mb-0">+ R$ 80,00</h2>
+          <span class="badge bg-white text-success shadow-sm mt-2 align-self-start">+8% de lucro acumulado</span>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card p-4 h-100 border border-2 border-success bg-white shadow-sm">
+          <h6 class="text-muted fw-bold"><i class="bi bi-bank text-success"></i> Património Total</h6>
+          <h2 class="fw-bold text-success mt-2 mb-0">R$ 1.080,00</h2>
+          <small class="text-muted mt-1">Valor pronto para resgate</small>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="mb-3 fw-bold"><i class="bi bi-book text-success"></i> Aprenda a Investir</h4>
+    <p class="text-muted mb-4">Descubra onde aplicar o dinheiro que sobrou do seu mês.</p>
+
+    <div class="row g-4 mb-5">
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm border-0">
+          <h5><i class="bi bi-safe text-success fs-3 mb-2 d-block"></i> Tesouro Direto</h5>
+          <p class="text-muted mt-2">Empreste dinheiro para o governo e receba com juros. Ideal para a sua reserva de emergência (Tesouro Selic).</p>
+          <button class="btn btn-outline-success mt-auto fw-bold">Aprender mais</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm border-0">
+          <h5><i class="bi bi-bank text-success fs-3 mb-2 d-block"></i> CDBs e LCI/LCA</h5>
+          <p class="text-muted mt-2">Títulos de bancos garantidos pelo FGC. Rendem mais que a poupança e são ideais para metas a médio prazo.</p>
+          <button class="btn btn-outline-success mt-auto fw-bold">Aprender mais</button>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100 shadow-sm border-0">
+          <h5><i class="bi bi-graph-up-arrow text-success fs-3 mb-2 d-block"></i> Ações e FIIs</h5>
+          <p class="text-muted mt-2">Torne-se sócio de empresas ou dono de imóveis. Maior risco, mas ótimo para receber dividendos todos os meses.</p>
+          <button class="btn btn-outline-success mt-auto fw-bold">Aprender mais</button>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="mb-3 fw-bold border-top pt-4"><i class="bi bi-bar-chart-line text-success"></i> Evolução do Património</h4>
+    <p class="text-muted mb-4">Acompanhe o crescimento dos seus investimentos ao longo do tempo.</p>
+
+    <div class="card p-4 shadow-sm border-0 w-100">
+      <div class="bar-chart-container px-3">
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 200</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 20%;"></div>
+          </div>
+          <span class="bar-label">Out</span>
+        </div>
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 400</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 38%;"></div>
+          </div>
+          <span class="bar-label">Nov</span>
+        </div>
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 420</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 40%;"></div>
+          </div>
+          <span class="bar-label">Dez</span>
+        </div>
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 650</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 60%;"></div>
+          </div>
+          <span class="bar-label">Jan</span>
+        </div>
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 880</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 80%;"></div>
+          </div>
+          <span class="bar-label">Fev</span>
+        </div>
+        
+        <div class="bar-col">
+          <span class="bar-value">R$ 1.080</span>
+          <div class="bar-wrapper">
+            <div class="bar" style="height: 100%;"></div>
+          </div>
+          <span class="bar-label">Mar</span>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

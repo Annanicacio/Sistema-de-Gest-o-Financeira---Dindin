@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dindin - Editar Salário</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar p-3 shadow-sm mb-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo"><i class="bi bi-cash-coin"></i> Dindin</a>
+      <div class="d-none d-md-block">
+        <a href="index.html" class="btn btn-light">Dashboard</a>
+        <a href="form.html" class="btn btn-light">Adicionar</a>
+        <a href="historico.html" class="btn btn-light">Histórico</a>
+        <a href="metas.html" class="btn btn-light">Metas</a>
+        <a href="investir.html" class="btn btn-light">Investimentos</a>
+        <a href="caridade.html" class="btn btn-light">Caridade</a>
+        <a href="perfil.html" class="btn btn-light"><i class="bi bi-person-circle"></i></a>
+        <a href="login.html" class="btn btn-outline-danger ms-2" title="Sair do Dindin"><i class="bi bi-box-arrow-right"></i> Sair</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mb-5">
+    <h3 class="mb-4 text-center">Configurar Entradas Mensais</h3>
+    <form class="card p-4 p-md-5 mx-auto" style="max-width: 600px;">
+      
+      <div class="mb-4">
+        <label class="form-label fw-bold text-success"><i class="bi bi-wallet2"></i> Salário Fixo Principal (R$)</label>
+        <input type="number" class="form-control form-control-lg border-success" value="3000.00" placeholder="0.00">
+        <small class="text-muted">Este valor será adicionado automaticamente todo mês.</small>
+      </div>
+
+      <h6 class="fw-bold mb-3 border-bottom pb-2">Outras Fontes de Renda (Este mês)</h6>
+      
+      <div class="row mb-3 g-3">
+        <div class="col-md-7">
+          <label class="form-label fw-bold">Descrição da Renda Extra</label>
+          <input type="text" class="form-control" placeholder="Ex: Venda de bolo, Freelance">
+        </div>
+        <div class="col-md-5">
+          <label class="form-label fw-bold">Valor (R$)</label>
+          <input type="number" class="form-control" placeholder="0.00">
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-end gap-2 mt-4 pt-3 border-top">
+        <a href="index.html" class="btn btn-light px-4">Cancelar</a>
+        <button type="submit" class="btn btn-success px-4">Salvar Entradas</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

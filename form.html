@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dindin - Adicionar Transação</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar p-3 shadow-sm mb-4">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="index.html" class="logo"><i class="bi bi-cash-coin"></i> Dindin</a>
+      <div class="d-none d-md-block">
+        <a href="index.html" class="btn btn-light">Dashboard</a>
+        <a href="form.html" class="btn btn-success">Adicionar</a>
+        <a href="historico.html" class="btn btn-light">Histórico</a>
+        <a href="metas.html" class="btn btn-light">Metas</a>
+        <a href="investir.html" class="btn btn-light">Investimentos</a>
+        <a href="caridade.html" class="btn btn-light">Caridade</a>
+        <a href="perfil.html" class="btn btn-light"><i class="bi bi-person-circle"></i></a>
+        <a href="login.html" class="btn btn-outline-danger ms-2" title="Sair do Dindin"><i class="bi bi-box-arrow-right"></i> Sair</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container mb-5">
+    <h3 class="mb-4 text-center">Adicionar Ganho ou Perda</h3>
+    
+    <form action="index.html" class="card p-4 p-md-5 mx-auto shadow-sm border-0" style="max-width: 650px;">
+      
+      <div class="d-flex gap-3 mb-4">
+        <div class="form-check flex-fill p-3 border rounded text-center bg-light">
+          <input class="form-check-input float-none mx-auto mb-2 d-block" type="radio" name="tipoTransacao" id="tipoGanho" value="ganho">
+          <label class="form-check-label fw-bold text-success d-block" for="tipoGanho">
+            <i class="bi bi-arrow-up-circle fs-5"></i> <br>Ganho
+          </label>
+        </div>
+        <div class="form-check flex-fill p-3 border rounded text-center bg-light">
+          <input class="form-check-input float-none mx-auto mb-2 d-block" type="radio" name="tipoTransacao" id="tipoPerda" value="perda" checked>
+          <label class="form-check-label fw-bold text-danger d-block" for="tipoPerda">
+            <i class="bi bi-arrow-down-circle fs-5"></i> <br>Perda
+          </label>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label fw-bold">Nome da transação</label>
+        <input type="text" class="form-control" placeholder="Ex: Conta de Luz, Salário, Freela" required>
+      </div>
+      
+      <div class="row mb-3 g-3">
+        <div class="col-md-6">
+          <label class="form-label fw-bold">Valor (R$)</label>
+          <input type="number" class="form-control" placeholder="0.00" step="0.01" required>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label fw-bold">Data</label>
+          <input type="date" class="form-control" required>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label fw-bold">Categoria</label>
+        <select class="form-select">
+          <option>Alimentação</option>
+          <option>Transporte</option>
+          <option>Saúde</option>
+          <option>Moradia</option>
+          <option>Lazer</option>
+          <option>Receita / Salário</option>
+          <option>Outro</option>
+        </select>
+      </div>
+
+      <div class="mb-4 p-3 border rounded bg-light">
+        <label class="form-label fw-bold border-bottom pb-2 d-block w-100 text-dark">Forma de Pagamento</label>
+        
+        <div class="row g-3 align-items-center mt-1">
+          <div class="col-md-6">
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="pagamento" id="pagAvista" checked>
+              <label class="form-check-label" for="pagAvista">À vista</label>
+            </div>
+            <div class="form-check form-check-inline">
+              <input class="form-check-input" type="radio" name="pagamento" id="pagParcelado">
+              <label class="form-check-label" for="pagParcelado">Parcelado</label>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="input-group">
+              <span class="input-group-text bg-white fw-bold text-muted" style="font-size: 0.9rem;">Nº de Parcelas</span>
+              <input type="number" class="form-control" placeholder="Ex: 12" min="2" max="48" title="Preencha apenas se for parcelado">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <label class="form-label fw-bold">Observações (Opcional)</label>
+        <textarea class="form-control" rows="2" placeholder="Adicione alguma descrição sobre essa transação..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-success w-100 py-3 fw-bold fs-5 shadow-sm" style="border-radius: 10px;">
+        <i class="bi bi-check2-circle"></i> Salvar Transação
+      </button>
+    </form>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
