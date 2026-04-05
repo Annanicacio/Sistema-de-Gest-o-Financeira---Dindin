@@ -47,7 +47,8 @@ Uma alternativa para rodar esse projeto:
 
 1. Faça o clone deste repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/dindin.git](https://github.com/SEU-USUARIO/dindin.git)
+   ``bash
+   git clone [https://github.com/Annanicacio/Sistema-de-Gest-o-Financeira---Dindin.git](https://github.com/Annanicacio/Sistema-de-Gest-o-Financeira---Dindin.git)
 2. Navegue até a pasta do projeto em sua máquina.
 
 3. Dê um duplo clique no arquivo login.html (ou index.html) para abri-lo em seu navegador de preferência.
